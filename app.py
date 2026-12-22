@@ -10,3 +10,8 @@ def auth_check(username, password):
 
 def _name_ = "__main__"
     print(f"({APP_NAME}-version)")
+def hello_world():
+    return "Hello, World!"
+
+if _name_  =  "_main_":
+    print(f"(APP_NAME)-version")
